@@ -1,0 +1,4 @@
+threads,schedule
+1,"guided,16"
+2,"guided,1"
+4,"dynamic,64"

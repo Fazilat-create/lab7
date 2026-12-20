@@ -1,0 +1,5 @@
+repeat,method,m,n,d,processes,threads,schedule,iterations,time_seconds
+1,seq,32,32,1,1,1,"none",32,0.000055
+1,omp,32,32,1,1,4,"dynamic,1",32,0.000223
+1,mpi,32,32,1,4,1,"none",32,0.000198
+1,hybrid,32,32,1,2,2,"guided,2",32,0.000240
